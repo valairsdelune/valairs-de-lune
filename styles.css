@@ -237,3 +237,70 @@ main {
     }
 
 }
+
+main {
+    width: 88%;
+    max-width: 1450px;
+    margin: 0 auto;
+}
+
+/* Video and description side by side */
+
+.project {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1.65fr) minmax(260px, 0.8fr);
+    gap: 65px;
+    align-items: center;
+}
+
+/* Make the video fill its entire column */
+
+.video-container {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background: transparent;
+}
+
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100% !important;
+    height: 100% !important;
+    border: 0;
+    display: block;
+}
+
+/* Typography */
+
+.logo {
+    font-family: 'Ballet', cursive;
+    font-weight: 400;
+}
+
+.project-information h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 42px;
+    font-weight: 400;
+}
+
+.project-description {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* Mobile layout */
+
+@media (max-width: 800px) {
+    .project {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .project-information h3 {
+        font-size: 34px;
+    }
+}
