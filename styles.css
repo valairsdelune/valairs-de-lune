@@ -1,15 +1,7 @@
-```css
-/* =========================================
-   VALAIRS DE LUNE
-   Independent Film Editing Portfolio
-   ========================================= */
-
-
-/* 1. DESIGN FOUNDATION */
+/* VALAIRS DE LUNE — PORTFOLIO */
 
 :root {
     --lavender: #DDCCDD;
-    --lavender-light: #E9DCE9;
     --ink: #302832;
     --muted: #746977;
     --line: rgba(48, 40, 50, 0.22);
@@ -21,19 +13,20 @@
     box-sizing: border-box;
 }
 
-html {
-    scroll-behavior: smooth;
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+    background-color: #DDCCDD !important;
 }
 
 body {
-    background: var(--lavender);
     color: var(--ink);
     font-family: 'DM Sans', sans-serif;
     -webkit-font-smoothing: antialiased;
 }
 
-
-/* 2. HEADER */
+/* HEADER */
 
 .header {
     width: 100%;
@@ -46,20 +39,16 @@ body {
     font-size: clamp(68px, 9vw, 120px);
     font-weight: 400;
     line-height: 1.15;
-    color: var(--ink);
 }
 
 .subtitle {
     margin-top: 14px;
-    font-family: 'DM Sans', sans-serif;
     font-size: 10px;
-    font-weight: 400;
     letter-spacing: 3px;
     color: var(--muted);
 }
 
-
-/* 3. MAIN CONTENT */
+/* MAIN */
 
 main {
     width: 88%;
@@ -67,8 +56,7 @@ main {
     margin: 0 auto;
 }
 
-
-/* 4. INTRODUCTION */
+/* INTRODUCTION */
 
 .introduction {
     margin-top: 150px;
@@ -86,11 +74,9 @@ main {
     font-family: 'Cormorant Garamond', serif;
     font-size: clamp(34px, 4vw, 52px);
     font-weight: 400;
-    line-height: 1.2;
 }
 
-
-/* 5. PROJECT LIST */
+/* PROJECTS */
 
 .projects {
     display: flex;
@@ -98,9 +84,6 @@ main {
     gap: 140px;
     padding-bottom: 160px;
 }
-
-
-/* 6. INDIVIDUAL PROJECT */
 
 .project {
     display: grid;
@@ -110,29 +93,43 @@ main {
     width: 100%;
 }
 
+/* ALL VIDEO AREAS */
 
-/* 7. VIDEO PLAYER */
-
-.video-container {
+.video-container,
+.video-placeholder {
     position: relative;
+    display: block;
     width: 100%;
+    min-width: 0;
     aspect-ratio: 16 / 9;
     overflow: hidden;
-    background: rgba(255,255,255,0.15);
+    background-color: rgba(255, 255, 255, 0.15);
 }
 
 .video-container iframe {
     position: absolute;
-    top: 0;
-    left: 0;
+    inset: 0;
+    display: block;
     width: 100%;
     height: 100%;
     border: 0;
-    display: block;
 }
 
+/* THIRD PROJECT PLACEHOLDER */
 
-/* 8. PROJECT INFORMATION */
+.video-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.video-placeholder span {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 65px;
+    color: rgba(48, 40, 50, 0.35);
+}
+
+/* PROJECT TEXT */
 
 .project-information {
     width: 100%;
@@ -140,7 +137,6 @@ main {
 }
 
 .project-number {
-    font-family: 'DM Sans', sans-serif;
     font-size: 10px;
     letter-spacing: 2px;
     color: var(--muted);
@@ -156,16 +152,13 @@ main {
 }
 
 .project-description {
-    font-family: 'DM Sans', sans-serif;
     font-size: 13px;
-    font-weight: 400;
     line-height: 1.9;
     color: #554B58;
     margin-bottom: 38px;
 }
 
-
-/* 9. PROJECT DETAILS */
+/* DETAILS */
 
 .project-details {
     border-top: 1px solid var(--line);
@@ -173,10 +166,8 @@ main {
 }
 
 .project-details p {
-    font-family: 'DM Sans', sans-serif;
     font-size: 11px;
     margin-bottom: 13px;
-    color: var(--ink);
 }
 
 .project-details span {
@@ -187,36 +178,14 @@ main {
     color: var(--muted);
 }
 
-
-/* 10. THIRD PROJECT PLACEHOLDER */
-
-.video-placeholder {
-    width: 100%;
-    aspect-ratio: 16 / 9;
-    background: var(--lavender-light);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-.video-placeholder span {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 65px;
-    font-weight: 400;
-    color: rgba(48, 40, 50, 0.35);
-}
-
-
-/* 11. FOOTER */
+/* FOOTER */
 
 .footer {
-    width: 100%;
     border-top: 1px solid var(--line);
     padding: 30px 6%;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    font-family: 'DM Sans', sans-serif;
     font-size: 9px;
     letter-spacing: 2px;
     color: var(--muted);
@@ -225,18 +194,11 @@ main {
 .footer a {
     color: var(--ink);
     text-decoration: none;
-    transition: opacity 0.3s ease;
 }
 
-.footer a:hover {
-    opacity: 0.5;
-}
-
-
-/* 12. TABLET */
+/* TABLET */
 
 @media (max-width: 1000px) {
-
     main {
         width: 90%;
     }
@@ -249,25 +211,17 @@ main {
     .projects {
         gap: 100px;
     }
-
 }
 
-
-/* 13. MOBILE */
+/* MOBILE */
 
 @media (max-width: 700px) {
-
     .header {
         padding-top: 40px;
     }
 
     .logo {
         font-size: 75px;
-    }
-
-    .subtitle {
-        font-size: 8px;
-        letter-spacing: 2px;
     }
 
     main {
@@ -299,16 +253,7 @@ main {
         font-size: 38px;
     }
 
-    .project-description {
-        font-size: 12px;
-        margin-bottom: 25px;
-    }
-
     .footer {
         padding: 25px 5%;
-        font-size: 8px;
-        letter-spacing: 1px;
     }
-
 }
-```
