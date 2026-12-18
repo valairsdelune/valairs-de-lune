@@ -1,5 +1,10 @@
 /* VALAIRS DE LUNE — PORTFOLIO */
-
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+    background-color: #DDCCDD !important;
+}
 :root {
     --lavender: #DDCCDD;
     --ink: #302832;
@@ -13,12 +18,7 @@
     box-sizing: border-box;
 }
 
-html,
-body {
-    width: 100%;
-    min-height: 100%;
-    background-color: #DDCCDD !important;
-}
+
 
 body {
     color: var(--ink);
